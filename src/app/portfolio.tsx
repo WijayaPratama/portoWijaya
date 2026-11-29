@@ -182,6 +182,13 @@ export default function Portfolio() {
               <div className="hero-identity">
                 <h1 id="hero-title" data-reveal>Wijaya Pratama</h1>
                 <p className="hero-role" data-reveal>Full-Stack Developer <span aria-hidden="true">/</span> Data &amp; AI</p>
+                <ul className="hero-experience" aria-label="Experience highlights">
+                  <li><strong>Team Leader</strong><span>Underwater Robotics</span></li>
+                  <li><strong>IT Support Intern</strong><span>BKI</span></li>
+                  <li><strong>Practicum Assistant</strong><span>Informatics Laboratory</span></li>
+                  <li><strong>Web Developer Intern</strong><span>CAATIS</span></li>
+                  <li><strong>Teaching Assistant</strong><span>Data Structures</span></li>
+                </ul>
               </div>
               <div className="actions">
                 <a className="button primary" href="#projects">View my work</a>
