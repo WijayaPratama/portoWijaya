@@ -13,7 +13,7 @@ export const projects = [
   {
     title: "AdminFlow — Internal Workflow & Approval Management System",
     category: "Full-Stack Web App",
-    liveUrl: "https://admin-flow-six.vercel.app/login",
+    liveUrl: "https://admin-flow-pink.vercel.app/login",
     githubUrl: "https://github.com/WijayaPratama/AdminFlow",
     description:
       "AdminFlow is a full-stack web application designed to help internal teams manage administrative requests, approval processes, task assignments, and progress monitoring in a centralized dashboard. The project simulates a real business workflow where users can submit requests, managers can review and approve them, and teams can track follow-up tasks until completion. This project demonstrates my ability to build an end-to-end web application with authentication, role-based access control, relational database design, CRUD operations, approval logic, task management, dashboard analytics, and responsive user interface design.",
