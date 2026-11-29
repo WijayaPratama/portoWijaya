@@ -2,7 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { ArrowDown, ChevronDown, Download, Mail } from "lucide-react";
+import { ArrowDown, ChevronDown, Download, Mail, Menu, X } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -61,6 +61,8 @@ export default function Portfolio() {
     };
   }, [publicationIndex]);
   const [navVisible, setNavVisible] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuToggle = useRef<HTMLButtonElement>(null);
 
   useLayoutEffect(() => {
     const updateNav = () => setNavVisible(window.scrollY > 48);
@@ -161,17 +163,28 @@ export default function Portfolio() {
   return (
     <div className="portfolio" ref={root}>
       <a href="#main" className="skip-link">Skip to content</a>
-      <header className="portfolio-header wrap" data-visible={navVisible} inert={!navVisible}>
-        <a href="#main" className="wordmark"><span>WP</span> Wijaya Pratama</a>
-        <nav aria-label="Main navigation">
+      <header className="portfolio-header wrap" data-visible={navVisible} inert={!navVisible} onKeyDown={(event) => {
+        if (event.key === "Escape" && menuOpen) {
+          setMenuOpen(false);
+          menuToggle.current?.focus();
+        }
+      }}>
+        <a href="#main" className="wordmark" onClick={() => setMenuOpen(false)}><span>WP</span> Wijaya Pratama</a>
+        <button ref={menuToggle} type="button" className="button outline nav-toggle" aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-controls="main-navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>
+          {menuOpen ? <X size={22} aria-hidden="true" /> : <Menu size={22} aria-hidden="true" />}
+        </button>
+        <nav id="main-navigation" aria-label="Main navigation" data-open={menuOpen} onClick={(event) => {
+          if ((event.target as HTMLElement).closest("a")) setMenuOpen(false);
+        }}>
           <a href="#about">About</a>
           <a href="#skills">Expertise</a>
           <a href="#projects">Work</a>
           <a href="#publications">Research</a>
           <a href="#achievements">Achievements</a>
           <a href="#certificates">Certificates</a>
+          <a className="mobile-contact" href="#contact">Contact</a>
         </nav>
-        <a className="button outline" href="#contact">Contact</a>
+        <a className="button outline desktop-contact" href="#contact">Contact</a>
       </header>
 
       <main id="main">
