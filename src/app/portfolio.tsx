@@ -16,8 +16,9 @@ const email = "pratamawijaya549@gmail.com";
 const github = "https://github.com/WijayaPratama";
 const linkedin = "https://www.linkedin.com/in/wijaya-pratama-702068200/";
 const skills = [
-  { title: "Full-stack development", detail: "I build web apps that take a workflow from submission to completion, with authentication, role-based access, and dashboards.", tools: "Next.js · TypeScript · Prisma · PostgreSQL", example: "AdminFlow / SIMPRO" },
-  { title: "Data analytics", detail: "I clean and explore datasets, extract skills from unstructured job listings, and present the findings in interactive dashboards.", tools: "Python · Pandas · SQL · Recharts", example: "Job Market Intelligence" },
+  { title: "Full-stack development", detail: "I build web apps that take a workflow from submission to completion, with authentication, role-based access, and dashboards. For AdminFlow, I use Prisma with PostgreSQL hosted on Neon.", tools: "Next.js · TypeScript · Prisma · PostgreSQL (Neon)", example: "AdminFlow / SIMPRO" },
+  { title: "Data analytics", detail: "I clean and explore datasets, extract skills from unstructured job listings, and present the findings in interactive dashboards. Job Market Intelligence uses PostgreSQL hosted on Supabase.", tools: "Python · Pandas · SQL · Supabase · Recharts", example: "Job Market Intelligence" },
+  { title: "Interactive web development", detail: "I built One Phone, One Table, a collection of party games that lets up to 20 people play together using a single phone.", tools: "React · TypeScript · Tailwind CSS · Vite", example: "One Phone, One Table" },
   { title: "Applied AI & Machine Learning", detail: "My research covers multimodal image classification and model interpretability. I also apply AI in web apps, from chatbot integration to text similarity and supervisor recommendations.", tools: "Multimodal deep learning · GhostNetV3 · Grad-CAM · TF-IDF · OpenAI-compatible APIs", example: "IEEE conference papers / SIMPRO / Wijaya AI" },
   { title: "Workflow automation", detail: "I turn repetitive document work into a single web workflow for generating debit notes, cost estimates, and invoices.", tools: "Python · Gradio · OpenPyXL · python-docx", example: "BKI internship" },
 ];
