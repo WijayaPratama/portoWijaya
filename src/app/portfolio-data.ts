@@ -1,4 +1,4 @@
-import { Award, Briefcase, GraduationCap, Trophy, Users } from 'lucide-react';
+import { Award, Briefcase, GraduationCap, Trophy, Users } from "lucide-react";
 
 export const projects = [
   {
@@ -96,19 +96,29 @@ export const projects = [
 
 export const publications = [
   {
-    title: "Multimodal Deep Learning for Dermatological Diagnosis: Integrating Clinical Metadata and Visual Features",
+    title:
+      "Multimodal Deep Learning for Dermatological Diagnosis: Integrating Clinical Metadata and Visual Features",
     authors: ["Wijaya Pratama", "Putu Harry Gunawan"],
-    conference: "International Conference on Data Science and Its Applications (ICoDSA)",
+    conference:
+      "International Conference on Data Science and Its Applications (ICoDSA)",
     year: 2026,
-    summary: "Explores how a deep learning model can combine clinical metadata with image features for dermatological diagnosis.",
+    summary:
+      "Explores how a deep learning model can combine clinical metadata with image features for dermatological diagnosis.",
     url: "https://ieeexplore.ieee.org/document/11754602",
   },
   {
-    title: "Interpretable Diabetic Retinopathy Severity Classification Using GhostNetV3 and Grad-CAM Visualization",
-    authors: ["Muhammad Sulthan Zaki", "Wijaya Pratama", "Mahmud Dwi Sulistiyo"],
-    conference: "IEEE International Conference on Artificial Intelligence and Mechatronics Systems (AIMS)",
+    title:
+      "Interpretable Diabetic Retinopathy Severity Classification Using GhostNetV3 and Grad-CAM Visualization",
+    authors: [
+      "Muhammad Sulthan Zaki",
+      "Wijaya Pratama",
+      "Mahmud Dwi Sulistiyo",
+    ],
+    conference:
+      "IEEE International Conference on Artificial Intelligence and Mechatronics Systems (AIMS)",
     year: 2026,
-    summary: "Uses GhostNetV3 to classify diabetic retinopathy severity and Grad-CAM to highlight image regions that influence the predictions.",
+    summary:
+      "Uses GhostNetV3 to classify diabetic retinopathy severity and Grad-CAM to highlight image regions that influence the predictions.",
     url: "https://ieeexplore.ieee.org/document/11712682",
   },
 ];

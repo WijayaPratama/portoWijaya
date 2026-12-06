@@ -206,7 +206,7 @@ export default function Portfolio() {
               </div>
               <div className="actions">
                 <a className="button primary" href="#projects">View my work</a>
-                <a className="button outline" href="/wijaya-pratama-cv.html" download><Download size={17} /> Download CV</a>
+                <a className="button outline" href="/CV_Wijaya_Pratama_ATS.pdf" download><Download size={17} /> Download CV</a>
               </div>
             </div>
             <div className="hero-visual">
@@ -319,7 +319,11 @@ export default function Portfolio() {
         <section id="achievements" className="section achievements-band">
           <div className="wrap about">
           <div><p className="eyebrow">Recognition</p><Heading title="Achievements." /></div>
-          <ul className="achievements">{achievements.map(({ title, subtitle }) => <li key={title}><strong>{title}</strong><span>{subtitle}</span></li>)}</ul>
+          <ul className="achievements">
+            {achievements.map(({ title, subtitle }) => (
+              <li key={title}><strong>{title}</strong><span>{subtitle}</span></li>
+            ))}
+          </ul>
           </div>
         </section>
 
@@ -343,7 +347,7 @@ export default function Portfolio() {
             <p>Open to full-stack development, data analytics, and applied AI roles.</p>
             <div className="actions">
               <a className="button primary" href={`mailto:${email}`}><Mail size={17} /> Email me</a>
-              <a className="button outline" href="/wijaya-pratama-cv.html" download><Download size={17} /> Download CV</a>
+              <a className="button outline" href="/CV_Wijaya_Pratama_ATS.pdf" download><Download size={17} /> Download CV</a>
               <a className="button outline" href={linkedin}><FaLinkedin size={17} /> LinkedIn</a>
               <a className="button outline" href={github}><FaGithub size={17} /> GitHub</a>
             </div>
