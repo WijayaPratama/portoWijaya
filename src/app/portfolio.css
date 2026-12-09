@@ -94,7 +94,15 @@ html:has(.portfolio) { scroll-behavior: auto; scroll-padding-top: 78px; }
 .publication p { color: var(--muted); }
 .publication-meta { font-size: .875rem; }
 .publication .button { justify-self: start; }
-.achievements li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 3px 16px; padding-block: 10px; border-bottom: 1px solid var(--line); }
+.achievements li { border-bottom: 1px solid var(--line); }
+.achievements button { display: flex; width: 100%; min-height: 44px; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 3px 16px; padding: 10px 6px; text-align: left; cursor: pointer; }
+.achievements button:hover { background: #e5f0e8; }
+.achievements button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.achievement-dialog { margin: auto; width: min(720px, calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow: auto; padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: white; color: var(--ink); }
+.achievement-dialog::backdrop { background: #14211cb3; }
+.achievement-dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.achievement-preview { position: relative; height: min(55dvh, 440px); margin-block: 14px; }
+.achievement-preview img { object-fit: contain; }
 .achievements span { color: var(--muted); font-size: .875rem; }
 .certificates { border-top: 1px solid var(--line); }
 .certificate-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 25px; }

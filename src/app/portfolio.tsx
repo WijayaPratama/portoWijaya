@@ -41,6 +41,8 @@ export default function Portfolio() {
   const revealed = useRef(false);
   const [publicationIndex, setPublicationIndex] = useState(0);
   const [selectedSkill, setSelectedSkill] = useState<number | null>(null);
+  const [certificateTitle, setCertificateTitle] = useState<string | null>(null);
+  const certificateDialog = useRef<HTMLDialogElement>(null);
   const publicationWindow = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -321,9 +323,32 @@ export default function Portfolio() {
           <div><p className="eyebrow">Recognition</p><Heading title="Achievements." /></div>
           <ul className="achievements">
             {achievements.map(({ title, subtitle }) => (
-              <li key={title}><strong>{title}</strong><span>{subtitle}</span></li>
+              <li key={title}>
+                <button type="button" aria-haspopup="dialog" onClick={() => {
+                  setCertificateTitle(title);
+                  certificateDialog.current?.showModal();
+                }}>
+                  <strong>{title}</strong><span>{subtitle}</span>
+                </button>
+              </li>
             ))}
           </ul>
+          <dialog ref={certificateDialog} className="achievement-dialog" aria-labelledby="certificate-title" onClose={() => setCertificateTitle(null)}>
+            <div className="achievement-dialog-header">
+              <h3 id="certificate-title">{certificateTitle}</h3>
+              <form method="dialog">
+                <button className="button outline" aria-label="Close certificate"><X size={18} aria-hidden="true" /></button>
+              </form>
+            </div>
+            {certificateTitle && (
+              <>
+                <div className="achievement-preview">
+                  <Image src={`/projects/assets/${encodeURIComponent(certificateTitle)}.preview.jpg`} alt={`Certificate for ${certificateTitle}`} fill sizes="(max-width: 760px) 90vw, 720px" />
+                </div>
+                <a className="button outline" href={`/projects/assets/${encodeURIComponent(certificateTitle)}.pdf`} target="_blank" rel="noreferrer">Open original PDF</a>
+              </>
+            )}
+          </dialog>
           </div>
         </section>
 
