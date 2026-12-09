@@ -95,6 +95,10 @@ html:has(.portfolio) { scroll-behavior: auto; scroll-padding-top: 78px; }
 .publication-meta { font-size: .875rem; }
 .publication .button { justify-self: start; }
 .achievements li { border-bottom: 1px solid var(--line); }
+.achievement-touch-hint { display: none; margin-top: 10px; color: var(--muted); font-size: .875rem; }
+@media (max-width: 959px), (pointer: coarse) {
+  .achievement-touch-hint { display: block; }
+}
 .achievements button { display: flex; width: 100%; min-height: 44px; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 3px 16px; padding: 10px 6px; text-align: left; cursor: pointer; }
 .achievements button:hover { background: #e5f0e8; }
 .achievements button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }

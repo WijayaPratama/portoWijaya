@@ -320,7 +320,11 @@ export default function Portfolio() {
 
         <section id="achievements" className="section achievements-band">
           <div className="wrap about">
-          <div><p className="eyebrow">Recognition</p><Heading title="Achievements." /></div>
+          <div>
+            <p className="eyebrow">Recognition</p>
+            <Heading title="Achievements." />
+            <p className="achievement-touch-hint">Tap an achievement to view its certificate.</p>
+          </div>
           <ul className="achievements">
             {achievements.map(({ title, subtitle }) => (
               <li key={title}>
